@@ -26,7 +26,7 @@
 ***
 
 ## Episode 1
-**Hello Type Class!** - [Видео](https://www.youtube.com/watch?v=zDQ7tNpjpEI&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik&index=1) эпизода.
+**Hello Type Class!** <a href="https://www.youtube.com/watch?v=zDQ7tNpjpEI&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik&index=1"><img src="https://www.youtube.com/yt/about/media/images/brand-resources/icons/YouTube_icon_full-color.svg" height="18" ></a>  
 ### Домашка
 
 ### Дополнительные материалы
@@ -34,7 +34,8 @@
 ***
 
 ## Episode 2
-**Let's Make a Deal with Type Class Instances.** - [Видео](https://www.youtube.com/watch?v=5aLNmqDWl4o&index=2&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik) эпизода.  
+**Let's Make a Deal with Type Class Instances.** 
+<a href="https://www.youtube.com/watch?v=5aLNmqDWl4o&index=2&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik"><img src="https://www.youtube.com/yt/about/media/images/brand-resources/icons/YouTube_icon_full-color.svg" height="18" ></a>  
 Как организовать несколько инстансов одного и того же тайпкласса? Что такое законы и что такое полугруппа?
 ### Домашка
 
@@ -51,7 +52,7 @@
 ***
 
 ## Episode 3
-**Lazy brain overflow** - [Видео](https://www.youtube.com/watch?v=rgXcuqZmz5I&index=3&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik) эпизода.  
+**Lazy brain overflow** <a href="https://www.youtube.com/watch?v=rgXcuqZmz5I&index=3&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik"><img src="https://www.youtube.com/yt/about/media/images/brand-resources/icons/YouTube_icon_full-color.svg" height="18" ></a>  
 cats.Eval. Модели вычислений. Стэкобезопасность. 
 Первая встреча с Foldable.
 ### Домашка
