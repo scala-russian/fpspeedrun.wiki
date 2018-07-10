@@ -34,7 +34,7 @@
 ***
 
 ## Episode 2
-**Let's Make a Deal with Type Class Instances.** - [Видео](https://www.youtube.com/watch?v=zDQ7tNpjpEI&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik&index=2) эпизода.  
+**Let's Make a Deal with Type Class Instances.** - [Видео](https://www.youtube.com/watch?v=5aLNmqDWl4o&index=2&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik) эпизода.  
 Как организовать несколько инстансов одного и того же тайпкласса? Что такое законы и что такое полугруппа?
 ### Домашка
 
