@@ -1,4 +1,4 @@
-##### Table of Contents  
+# Table of Contents  
 * [Season 1](#season-1)  
    - [Episode 1](#episode-1)  
        * [Домашка](#Домашка) 
