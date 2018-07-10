@@ -51,7 +51,7 @@
 ***
 
 ## Episode 3
-**Lazy brain overflow** - [Видео](https://www.youtube.com/watch?v=zDQ7tNpjpEI&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik&index=3) эпизода.  
+**Lazy brain overflow** - [Видео](https://www.youtube.com/watch?v=rgXcuqZmz5I&index=3&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik) эпизода.  
 cats.Eval. Модели вычислений. Стэкобезопасность. 
 Первая встреча с Foldable.
 ### Домашка
