@@ -63,6 +63,9 @@ cats.Eval. Модели вычислений. Стэкобезопасность
 
 ## Episode 4
 ### Домашка
+Реализовать инстансы `Foldable` для классов `Collect` и `FlatMap` из [streams.scala](https://github.com/scala-russian/fpspeedrun/blob/run4/src/main/scala/fpspeedrun/foldables/streams.scala).
+
+Написать класс-обертку для `String` и инстанс `Foldable` для него, позволяющие делать посимвольные свёртки строк, не пользуясь конвертацией в промежуточную коллекцию.
 
 ### Дополнительные материалы
 
