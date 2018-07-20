@@ -62,6 +62,8 @@ cats.Eval. Модели вычислений. Стэкобезопасность
 ***
 
 ## Episode 4
+**To Fold Unfoldable** <a href="https://www.youtube.com/watch?v=Vr8EMl_zH2k&index=4&list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik"><img src="https://www.youtube.com/yt/about/media/images/brand-resources/icons/YouTube_icon_full-color.svg" height="18" ></a>  
+Орлята продолжают знакомство с классом типов Foldable и заодно продолжают тренировать технику стекобезопасного программирования.
 ### Домашка
 Реализовать инстансы `Foldable` для классов `Collect` и `FlatMap` из [streams.scala](https://github.com/scala-russian/fpspeedrun/blob/run4/src/main/scala/fpspeedrun/foldables/streams.scala).
 
