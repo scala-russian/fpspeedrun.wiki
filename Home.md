@@ -58,9 +58,11 @@ cats.Eval. Модели вычислений. Стэкобезопасность
 ### Домашка
 1. Необходимо создать свой собственный тайпкласс Foldable и объявить в нем три функции:
 * абстрактную foldMapLazy с сигнатурой:
+```
+type LazyMonoid[A] = Monoid[Eval[A]]
+def foldMapLazy[A, B: LazyMonoid](fa: F[A])(f: A => Eval[B]): Eval[B]
+```
 
-`type LazyMonoid[A] = Monoid[Eval[A]]`
-`def foldMapLazy[A, B: LazyMonoid](fa: F[A])(f: A => Eval[B]): Eval[B]`
 * foldRightLazy (реализовать через foldMapLazy, сигнатура должна быть как в cats)
 * foldLeft (реализовать через foldMapLazy, сигнатура должна быть как в cats)
 
